@@ -12,4 +12,4 @@
 # Rop Making machine
 |SI No|Electrical Components|Mechanical Components|Mechanism Identified|Links|
 |-----|---------------------|---------------------|--------------------|-----|
-|3.|PCB,Stepper motor,male and female header pins,LM7809,Nan Arduino,LCD screen,DC motor|Belt,Bearing,Gears,shaft,buttons|when we start the machine with help of switch the LCD screen will display to set the size of thread to be wounded and the motor will start to rotate and the give threads will start to wound the given material|https://youtu.be/25mmaiZ_gGk|
+|3.|PCB,Stepper motor,male and female header pins,LM7809,Nan Arduino,LCD screen,DC motor|Belt,Bearing,Gears,shaft,buttons|when we start the machine with help of switch the LCD screen will display to set the size of thread to be wounded and the motor will start to rotate and the given threads will start to wound the given material|https://youtu.be/25mmaiZ_gGk|
